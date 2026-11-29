@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<!-- saved from url=(0121)file:///C:/Users/Admin/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/fv/yyyyy/index.html -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Цифровая инфраструктура лицея — Исследовательский проект</title>
+  <link rel="stylesheet" href="./Цифровая инфраструктура лицея — Исследовательский проект_files/style.css">
+  <script src="./Цифровая инфраструктура лицея — Исследовательский проект_files/chart.js.Без названия"></script>
+</head>
+<body>
+
+  <!-- Навигация -->
+  <nav class="navbar">
+    <div class="logo">ЦИФРОВОЙ ЛИЦЕЙ</div>
+    <ul class="nav-links">
+      <li><a href="file:///C:/Users/Admin/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/fv/yyyyy/index.html#hero">Главная</a></li>
+      <li><a href="file:///C:/Users/Admin/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/fv/yyyyy/index.html#stats">Статистика</a></li>
+      <li><a href="file:///C:/Users/Admin/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/fv/yyyyy/index.html#compare">Сравнение</a></li>
+      <li><a href="file:///C:/Users/Admin/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/fv/yyyyy/index.html#problems">Проблемы</a></li>
+      <li><a href="file:///C:/Users/Admin/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/fv/yyyyy/index.html#recommend">Рекомендации</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header id="hero" class="hero">
+    <div class="hero-content">
+      <h1>Оценка цифровой<br>инфраструктуры лицея</h1>
+      <p class="subtitle">Качество интернета • Компьютерное оборудование • Цифровая среда</p>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="number" data-target="120">120</span>
+          <span class="label">Респондентов</span>
+        </div>
+        <div class="stat-card">
+          <span class="number" data-target="100">100</span>
+          <span class="label">Студентов</span>
+        </div>
+        <div class="stat-card">
+          <span class="number" data-target="20">20</span>
+          <span class="label">Преподавателей</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-glow"></div>
+  </header>
+
+  <!-- Ключевые цифры -->
+  <section class="key-findings">
+    <div class="container">
+      <h2>Главные выводы исследования</h2>
+      <div class="findings-grid">
+        <div class="finding-card red">
+          <div class="icon">⚡</div>
+          <h3>69%</h3>
+          <p>студентов отмечают перебои интернета</p>
+        </div>
+        <div class="finding-card orange">
+          <div class="icon">📶</div>
+          <h3>61%</h3>
+          <p>студентов ставят интернет в приоритет улучшений</p>
+        </div>
+        <div class="finding-card teal">
+          <div class="icon">💻</div>
+          <h3>47%</h3>
+          <p>сталкиваются с медленной работой техники</p>
+        </div>
+        <div class="finding-card blue">
+          <div class="icon">📉</div>
+          <h3>40%</h3>
+          <p>ощущают заметное влияние проблем на обучение</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Статистика студентов -->
+  <section id="stats" class="section">
+    <div class="container">
+      <h2>Результаты студентов <span>(n = 100)</span></h2>
+      
+      <div class="charts-grid">
+        <div class="chart-box">
+          <h3>Стабильность интернета</h3>
+          <canvas id="internetChart" width="394" height="394" style="display: block; box-sizing: border-box; height: 315.7px; width: 315.7px;"></canvas>
+        </div>
+        <div class="chart-box">
+          <h3>Приоритет улучшений</h3>
+          <canvas id="priorityChart" width="394" height="197" style="display: block; box-sizing: border-box; height: 157.9px; width: 315.7px;"></canvas>
+        </div>
+        <div class="chart-box">
+          <h3>Влияние на обучение</h3>
+          <canvas id="impactChart" width="394" height="394" style="display: block; box-sizing: border-box; height: 315.7px; width: 315.7px;"></canvas>
+        </div>
+        <div class="chart-box">
+          <h3>Достаточность компьютеров</h3>
+          <canvas id="pcsChart" width="394" height="394" style="display: block; box-sizing: border-box; height: 315.7px; width: 315.7px;"></canvas>
+        </div>
+      </div>
+
+      <!-- Таблицацы -->
+      <div class="tables-grid">
+        <div class="table-card">
+          <h3>Проблемы с техникой</h3>
+          <table>
+            <tbody><tr><th>Проблема</th><th>Упоминаний</th></tr>
+            <tr><td>Медленная работа</td><td>47</td></tr>
+            <tr><td>Не включается</td><td>25</td></tr>
+            <tr><td>Клавиатура / мышь</td><td>11</td></tr>
+            <tr><td>Монитор</td><td>10</td></tr>
+          </tbody></table>
+        </div>
+        <div class="table-card">
+          <h3>Программные трудности</h3>
+          <table>
+            <tbody><tr><th>Проблема</th><th>Упоминаний</th></tr>
+            <tr><td>Работает медленно</td><td>47</td></tr>
+            <tr><td>Нет нужной программы</td><td>26</td></tr>
+            <tr><td>Не запускается</td><td>22</td></tr>
+            <tr><td>Ошибки / обновления</td><td>16</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Сравнение -->
+  <section id="compare" class="section dark">
+    <div class="container">
+      <h2>Сравнение студентов и преподавателей</h2>
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Показатель</th>
+              <th>Студенты</th>
+              <th>Преподаватели</th>
+              <th>Статус</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Перебои интернета</td>
+              <td>69%</td>
+              <td>65%</td>
+              <td><span class="badge match">Совпадает</span></td>
+            </tr>
+            <tr>
+              <td>Приоритет: Интернет</td>
+              <td>61%</td>
+              <td>65%</td>
+              <td><span class="badge match">Совпадает</span></td>
+            </tr>
+            <tr>
+              <td>Оборудование достаточно</td>
+              <td>51%</td>
+              <td>50%</td>
+              <td><span class="badge match">Совпадает</span></td>
+            </tr>
+            <tr>
+              <td>Платформы удобны</td>
+              <td>55%</td>
+              <td>95%</td>
+              <td><span class="badge diff">Различие</span></td>
+            </tr>
+            <tr>
+              <td>Заметное влияние на процесс</td>
+              <td>40%</td>
+              <td>55%</td>
+              <td><span class="badge close">Близко</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Проблемы -->
+  <section id="problems" class="section">
+    <div class="container">
+      <h2>Карта ключевых проблем</h2>
+      <div class="problems-grid">
+        <div class="problem-card">
+          <div class="rank">01</div>
+          <h3>Нестабильный интернет</h3>
+          <p>Главная проблема обеих групп. 69% студентов и 65% преподавателей отмечают перебои. Особенно мешает на уроках и при выполнении заданий.</p>
+        </div>
+        <div class="problem-card">
+          <div class="rank">02</div>
+          <h3>Медленная техника</h3>
+          <p>47% студентов жалуются на медленную работу компьютеров. Четверть сталкивалась с тем, что техника вообще не включается.</p>
+        </div>
+        <div class="problem-card">
+          <div class="rank">03</div>
+          <h3>Проблемы с ПО</h3>
+          <p>Медленный запуск, отсутствие нужных программ, ошибки обновлений. 61% студентов иногда или часто сталкиваются с программными трудностями.</p>
+        </div>
+        <div class="problem-card">
+          <div class="rank">04</div>
+          <h3>Неравномерная доступность</h3>
+          <p>37% студентов считают компьютеров недостаточно. Преподаватели тоже отмечают нехватку мощного оборудования.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Рекомендации -->
+  <section id="recommend" class="section dark">
+    <div class="container">
+      <h2>Практические рекомендации</h2>
+      <div class="recs-grid">
+        <div class="rec-card high">
+          <span class="priority">Высокий приоритет</span>
+          <h3>Усиление Wi-Fi и сети</h3>
+          <ul>
+            <li>Диагностика покрытия в кабинетах</li>
+            <li>Настройка точек доступа</li>
+            <li>Оптимизация нагрузки в часы пик</li>
+          </ul>
+        </div>
+        <div class="rec-card medium">
+          <span class="priority">Средний приоритет</span>
+          <h3>Обновление оборудования</h3>
+          <ul>
+            <li>Ремонт неисправных компьютеров</li>
+            <li>Поэтапная замена устаревших ПК</li>
+            <li>Актуализация необходимого ПО</li>
+          </ul>
+        </div>
+        <div class="rec-card long">
+          <span class="priority">Долгосрочные меры</span>
+          <h3>Системные улучшения</h3>
+          <ul>
+            <li>План модернизации на 1–2 года</li>
+            <li>Единая цифровая платформа</li>
+            <li>Регулярный мониторинг удовлетворённости</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Исследовательский проект 2026 • 120 респондентов • Данные анкетирования студентов и преподавателей</p>
+      <p class="small">Все цифры взяты исключительно из предоставленных таблиц опроса</p>
+    </div>
+  </footer>
+
+  <script>
+    // Анимация чисел
+    const counters = document.querySelectorAll('.number');
+    const speed = 40;
+    counters.forEach(counter => {
+      const update = () => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText;
+        const inc = target / speed;
+        if (count < target) {
+          counter.innerText = Math.ceil(count + inc);
+          setTimeout(update, 30);
+        } else {
+          counter.innerText = target;
+        }
+      };
+      update();
+    });
+
+    // Charts
+    const teal = '#0D7377';
+    const dark = '#1B3A4B';
+    const light = '#E8F4F5';
+
+    // Интернет
+    new Chart(document.getElementById('internetChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Иногда перебои', 'Часто перебои', 'Обычно стабильно', 'Всегда стабильно', 'Не пользуюсь'],
+        datasets: [{
+          data: [41, 28, 21, 9, 1],
+          backgroundColor: ['#0D7377', '#14919B', '#2A9D8F', '#48B5A8', '#A8DADC'],
+          borderWidth: 0
+        }]
+      },
+      options: {
+        plugins: { legend: { position: 'bottom', labels: { color: '#ccc', font: { size: 11 } } } },
+        cutout: '60%'
+      }
+    });
+
+    // Приоритет
+    new Chart(document.getElementById('priorityChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Интернет', 'Компьютеры', 'ПО', 'Цифр. инструменты', 'Другое'],
+        datasets: [{
+          data: [61, 20, 9, 7, 3],
+          backgroundColor: ['#0D7377', '#14919B', '#2A9D8F', '#48B5A8', '#A8DADC'],
+          borderRadius: 6
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        plugins: { legend: { display: false } },
+        scales: {
+          x: { ticks: { color: '#aaa' }, grid: { color: '#222' } },
+          y: { ticks: { color: '#ccc' }, grid: { display: false } }
+        }
+      }
+    });
+
+    // Влияние
+    new Chart(document.getElementById('impactChart'), {
+      type: 'pie',
+      data: {
+        labels: ['Незначительно', 'Заметно', 'Не мешают', 'Практически не', 'Очень сильно'],
+        datasets: [{
+          data: [36, 34, 17, 7, 6],
+          backgroundColor: ['#0D7377', '#E76F51', '#2A9D8F', '#48B5A8', '#E63946'],
+          borderWidth: 0
+        }]
+      },
+      options: {
+        plugins: { legend: { position: 'bottom', labels: { color: '#ccc', font: { size: 11 } } } }
+      }
+    });
+
+    // Компьютеры
+    new Chart(document.getElementById('pcsChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Скорее да', 'Скорее нет', 'Да', 'Не могу оценить', 'Нет'],
+        datasets: [{
+          data: [37, 28, 14, 12, 9],
+          backgroundColor: ['#0D7377', '#E76F51', '#2A9D8F', '#6B7280', '#E63946'],
+          borderWidth: 0
+        }]
+      },
+      options: {
+        plugins: { legend: { position: 'bottom', labels: { color: '#ccc', font: { size: 11 } } } },
+        cutout: '55%'
+      }
+    });
+  </script>
+
+</body></html>
